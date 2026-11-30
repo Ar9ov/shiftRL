@@ -1,0 +1,260 @@
+{
+  "source": "uploaded terminal text; values are rounded to print precision; not direct simulator audit",
+  "files": {
+    "coarse": {
+      "path": "delta_blend_run.txt",
+      "sha256": "bbd610f84f7c32f7bfe6b934786f46face6e2fc55e751a5425542d2f0d545ac5",
+      "rows_parsed": 60,
+      "summaries": {
+        "bc": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 41.068,
+          "passes": 6,
+          "mean_return_rounded": -463.0
+        },
+        "blend_0.02": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 132.972,
+          "passes": 2,
+          "mean_return_rounded": -1061.2
+        },
+        "blend_0.05": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 492.618,
+          "passes": 0,
+          "mean_return_rounded": -2290.4
+        },
+        "blend_0.1": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 419.116,
+          "passes": 0,
+          "mean_return_rounded": -2117.0
+        },
+        "blend_inf": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 134.52,
+          "passes": 0,
+          "mean_return_rounded": -1370.3
+        },
+        "thermostat_kp_0.25": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 0.0,
+          "passes": 10,
+          "mean_return_rounded": -190.5
+        }
+      }
+    },
+    "fine": {
+      "path": "delta_blend_fine.txt",
+      "sha256": "cfb7076420d6f96bf72a28bf2a7bfa739f64c95da114139e0bef875400bf4ba8",
+      "rows_parsed": 50,
+      "summaries": {
+        "bc": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 41.068,
+          "passes": 6,
+          "mean_return_rounded": -463.0
+        },
+        "blend_0.001": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 53.135,
+          "passes": 6,
+          "mean_return_rounded": -525.0
+        },
+        "blend_0.003": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 72.767,
+          "passes": 5,
+          "mean_return_rounded": -626.5
+        },
+        "blend_0.01": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 96.703,
+          "passes": 4,
+          "mean_return_rounded": -778.5
+        },
+        "thermostat_kp_0.25": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 0.0,
+          "passes": 10,
+          "mean_return_rounded": -190.5
+        }
+      }
+    },
+    "ablation": {
+      "path": "bc_ablation.txt",
+      "sha256": "dd70de6d3b05f5bd511f0b52668c1d080054033841b6c112603cd96b80713310",
+      "rows_parsed": 20,
+      "summaries": {
+        "norm": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 3.579,
+          "passes": 9,
+          "mean_return_rounded": -280.1
+        },
+        "raw": {
+          "n": 10,
+          "seeds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mean_cost_rounded": 508.703,
+          "passes": 0,
+          "mean_return_rounded": -2384.4
+        }
+      }
+    }
+  }
+}

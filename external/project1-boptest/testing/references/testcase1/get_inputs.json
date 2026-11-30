@@ -1,0 +1,1 @@
+{"oveAct_activate": {"Unit": null, "Description": "Activation for Heater/Cooler thermal power", "Minimum": null, "Maximum": null}, "oveAct_u": {"Unit": "W", "Description": "Heater/Cooler thermal power", "Minimum": -10000, "Maximum": 10000}}

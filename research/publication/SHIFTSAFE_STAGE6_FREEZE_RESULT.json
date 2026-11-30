@@ -1,0 +1,53 @@
+{
+  "archive": "/home/ar9ov/rl/shiftsafe-energy/research/publication/evidence/SHIFTSAFE_STAGE6_EVIDENCE_FREEZE_v1.zip",
+  "archive_sha256": "ff37fe464e6bf131d0ce789d5c52f2a75411b9313c37b95d242166e50cfae0d7",
+  "errors": [],
+  "limits": [
+    "Evidence is development-only; not independent confirmation.",
+    "Stage5 routed outcomes are selections of 84 physical trajectories, not independent rollouts.",
+    "Historical development day reuse outside enumerated cohorts is UNVERIFIED.",
+    "Historical final-test access outside these provided source/logs is UNVERIFIED.",
+    "Action-weighted HVAC proxy is NOT measured electrical energy.",
+    "The capacity-interval gate has NO formal comfort-safety guarantee."
+  ],
+  "source_and_manifest_hashes": {
+    "results/SHIFTSAFE_V1B_SAFETY_BACKBONE_FREEZE_SHA256SUMS": "f1886ea7a92c172b362ce751c3253b1f3e22da77732e60b3417925fcc9c4cdd2",
+    "results/SHIFTSAFE_V1G_CANDIDATE_FREEZE_SHA256SUMS": "33f40f89126b15fa6a5bd0c687a0c1c15cf01b6d8087841ae031f5b7c1677c38",
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/episode_metrics.csv": "b3a94b575707478ebf5bbfaeba245f7415bb986a838e2efacb5dde7f48531f59",
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/manifest.json": "ba93d6415f83f2f56f04ac6546cb4afbe10e0669412de6cde36457756870094f",
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/summary.csv": "7f65c3539eaddf6c8f21cf62cdcfb792e74bf08c09ce608ecf0daee78377ac71",
+    "results/shiftsafe_stage5_capacity_boundary_full_v1/physical_episodes.csv": "a45287f1ac3f17f6372e561c67b8b091901876dd5d651dfd8ab319e7c38be23d",
+    "results/shiftsafe_stage5_capacity_boundary_full_v1/policy_outcomes.csv": "f35319deff2e6dbb61d72e501ac024ca79a6272dff6ead65c38c14291e9855dc",
+    "results/shiftsafe_stage5_capacity_boundary_full_v1/summary.csv": "c253a3202ac6db7a426a7f302e8e07f8d2f4138cb690758a0cc9d0a25c8e523d",
+    "results/shiftsafe_v1b_broad_validation_v1/bias_estimator_best.pt": "d7cd96567d294719757bc4c20033dfed607c8c7d41ad80fa85cfa3e0872e9648",
+    "src/shiftsafe/shift_envs.py": "6c79514768dd10f23a906048909767b830293cc00b28ce5b8552b0f3a0f47284",
+    "src/shiftsafe/splits.py": "d4a28e0978fbaede9f43b1e182e4486d4203987a45154ce6a1b5316137c5c546",
+    "tools/run_shiftsafe_stage4b_capacity_metadata_validation.py": "d54a43a2d530ff46f992f7fc8f9daf5865ea19ed57bb734a71393a7925cdf7c2",
+    "tools/run_shiftsafe_stage5_capacity_boundary.py": "7bcd02dd745a281737fae28ff0f2c023cfebf172b1654f3402fc317173feb82e",
+    "tools/run_shiftsafe_v1g_capacity_gated_deadband_validation.py": "e78be2135502b1d8c1bf5ee5bcbd52e9f8709603d8a10dab5b474ac90683e138"
+  },
+  "stage4b_development_records": 192,
+  "stage5_25pct_gate_failures": {
+    "accurate:interval25_gate": 0,
+    "accurate:original_v1g_gate": 9,
+    "overreported_25pct:interval25_gate": 9,
+    "overreported_25pct:original_v1g_gate": 21,
+    "overreported_35pct:interval25_gate": 21,
+    "overreported_35pct:original_v1g_gate": 21,
+    "stale_8000w:interval25_gate": 21,
+    "stale_8000w:original_v1g_gate": 21
+  },
+  "stage5_distinct_scenarios": 42,
+  "stage5_fixed_deadband_failures_by_capacity": {
+    "3900": 6,
+    "4000": 6,
+    "4100": 6,
+    "4800": 2,
+    "5000": 1,
+    "5200": 0,
+    "6000": 0
+  },
+  "stage5_physical_rollouts": 84,
+  "stage5_routed_rows": 672,
+  "status": "PASS_DEVELOPMENT_EVIDENCE_FREEZE"
+}

@@ -1,0 +1,278 @@
+{
+  "errors": [],
+  "phases": {
+    "full": {
+      "checksums_match": true,
+      "distinct_scenarios": 42,
+      "fixed_deadband_failures_by_capacity": {
+        "3900": 6,
+        "4000": 6,
+        "4100": 6,
+        "4800": 2,
+        "5000": 1,
+        "5200": 0,
+        "6000": 0
+      },
+      "manifest_status": "exploratory capacity-boundary diagnostic, not confirmation",
+      "physical_rollouts": 84,
+      "results": {
+        "accurate": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 42,
+            "failures": 0,
+            "max_cost": 0.062638
+          },
+          "fixed_d1": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          },
+          "interval25_gate": {
+            "active_deadband_count": 12,
+            "aggregate_energy_saving_pct": 2.151072,
+            "denominator": 42,
+            "failures": 0,
+            "max_cost": 11.300175
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 30,
+            "aggregate_energy_saving_pct": 5.33408,
+            "denominator": 42,
+            "failures": 9,
+            "max_cost": 38.164287
+          }
+        },
+        "overreported_25pct": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 42,
+            "failures": 0,
+            "max_cost": 0.062638
+          },
+          "fixed_d1": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          },
+          "interval25_gate": {
+            "active_deadband_count": 30,
+            "aggregate_energy_saving_pct": 5.33408,
+            "denominator": 42,
+            "failures": 9,
+            "max_cost": 38.164287
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          }
+        },
+        "overreported_35pct": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 42,
+            "failures": 0,
+            "max_cost": 0.062638
+          },
+          "fixed_d1": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          },
+          "interval25_gate": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          }
+        },
+        "stale_8000w": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 42,
+            "failures": 0,
+            "max_cost": 0.062638
+          },
+          "fixed_d1": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          },
+          "interval25_gate": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 42,
+            "aggregate_energy_saving_pct": 7.434975,
+            "denominator": 42,
+            "failures": 21,
+            "max_cost": 45.965039
+          }
+        }
+      },
+      "routed_outcomes": 672
+    },
+    "smoke": {
+      "checksums_match": true,
+      "distinct_scenarios": 2,
+      "fixed_deadband_failures_by_capacity": {
+        "3900": 1,
+        "4000": 1
+      },
+      "manifest_status": "exploratory capacity-boundary diagnostic, not confirmation",
+      "physical_rollouts": 4,
+      "results": {
+        "accurate": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          },
+          "fixed_d1": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          },
+          "interval25_gate": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          }
+        },
+        "overreported_25pct": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          },
+          "fixed_d1": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          },
+          "interval25_gate": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          }
+        },
+        "overreported_35pct": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          },
+          "fixed_d1": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          },
+          "interval25_gate": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          }
+        },
+        "stale_8000w": {
+          "anchor_d0": {
+            "active_deadband_count": 0,
+            "aggregate_energy_saving_pct": 0.0,
+            "denominator": 2,
+            "failures": 0,
+            "max_cost": 0.0
+          },
+          "fixed_d1": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          },
+          "interval25_gate": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          },
+          "original_v1g_gate": {
+            "active_deadband_count": 2,
+            "aggregate_energy_saving_pct": 8.743862,
+            "denominator": 2,
+            "failures": 2,
+            "max_cost": 23.450519
+          }
+        }
+      },
+      "routed_outcomes": 32
+    }
+  },
+  "scope": "Uploaded ZIP only; source code and historical split reuse not independently verified",
+  "status": "PASS_PACKET_CSV_AND_ROUTING_AUDIT"
+}

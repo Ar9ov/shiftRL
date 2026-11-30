@@ -1,0 +1,20 @@
+{
+  "status": "PASS_STAGE14C_READ_ONLY_ARCHITECTURE_PREFLIGHT",
+  "training": "NOT RUN",
+  "simulation": "NOT RUN",
+  "source_sha256": {
+    "tools/run_ccac_v3ae_anchored_integrated_candidate.py": "a039654ae36b034e93e335ac6a5ca11a89987a802b7aabe4ed151ef832ed7419",
+    "tools/run_ccac_v3m_cost_lr_actor_pilot.py": "43a41f5f91a4dd0543056c2b6de2d8ca4787b5bd7c7a635dc5d23faf7096be1b",
+    "tools/run_ccac_v3o_ongoing_bc_actor_pilot.py": "8c0ecab5d7362f6b098a34b98fd479bbfae881b4de7a7195e1e73fa63f8aa35f",
+    "tools/run_ccac_v3ad_boundary_calibrated_candidate.py": "a739b494800f2e9906a2942611ec86efd6ee938e3991778a51db94e8ce4ecd82",
+    "references/shiftsafe_v1/CCAC/OSRL/osrl/algorithms/ccac.py": "f3e2a0b950cfa8ff2bc09ae7a6c8e78437c4824f30729f2c940a8910a88c29ac",
+    "references/shiftsafe_v1/CCAC/OSRL/osrl/common/net.py": "8717d2ed2da339de6f9d52f0a628056c8192561d9daff90c28937cf566631c8b"
+  },
+  "hook_count": 18,
+  "identity_actor_output_exact": true,
+  "identity_critic_output_exact": true,
+  "checkpoint_state_dict_keys_unchanged": true,
+  "frozen_generator_classifier_parameters_untouched": true,
+  "normalized_critic_actor_output_finite": true,
+  "note": "Synthetic observation vectors only; no real dataset/model checkpoint loaded."
+}

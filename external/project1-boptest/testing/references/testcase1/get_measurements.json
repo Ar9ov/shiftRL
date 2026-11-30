@@ -1,0 +1,1 @@
+{"CO2RooAir_y": {"Unit": "ppm", "Description": "Zone air CO2 concentration", "Minimum": null, "Maximum": null}, "PHeaCoo_y": {"Unit": "W", "Description": "Heater/Cooler power", "Minimum": null, "Maximum": null}, "TRooAir_y": {"Unit": "K", "Description": "Zone air temperature", "Minimum": null, "Maximum": null}}

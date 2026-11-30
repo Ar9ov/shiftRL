@@ -1,0 +1,921 @@
+{
+  "candidate_test_days_from_stage7_proposal": [
+    6,
+    13,
+    19,
+    86,
+    93,
+    99,
+    166,
+    173,
+    179,
+    266,
+    273,
+    279
+  ],
+  "declared_positive_test_used": [],
+  "generated_utc": "2026-11-04T04:55:50.980906+00:00",
+  "git_head": "UNVERIFIED",
+  "git_history": {
+    "available": false
+  },
+  "git_status_porcelain": "",
+  "historical_no_access_proof": "UNVERIFIED",
+  "independent_confirmation_run": "NOT RUN",
+  "inventory": {
+    "extension_counts": {
+      "(none)": 170,
+      ".csv": 482,
+      ".diff": 1,
+      ".gz": 1,
+      ".json": 438,
+      ".jsonl": 50,
+      ".lock": 1,
+      ".log": 30,
+      ".md": 43,
+      ".npz": 112,
+      ".png": 9,
+      ".pt": 350,
+      ".py": 264,
+      ".save": 1,
+      ".sh": 3,
+      ".toml": 1,
+      ".txt": 44,
+      ".xlsx": 1,
+      ".yaml": 2,
+      ".zip": 5
+    },
+    "metadata_json_files_read": 106,
+    "metadata_json_skipped": [],
+    "reserved_name_paths_name_only_count_or_more": 200,
+    "reserved_name_paths_sample": [
+      "tools/run_cpq_v1_final_test_frozen.py",
+      "tools/audit_cpq_v1_final_test.py",
+      "tests/test_evaluation.py",
+      "tests/test_cpq_v1.py",
+      "tests/test_stage4_capacity_metadata.py",
+      "tests/test_ccac_hvac_v2.py",
+      "tests/test_datasets.py",
+      "tests/test_iql.py",
+      "tests/test_ccac_reference_compat.py",
+      "tests/test_ccac_hvac_v3a_bellman_only.py",
+      "tests/test_cql.py",
+      "tests/test_cql_v2.py",
+      "tests/test_shiftsafe_stage7_split_provenance.py",
+      "tests/test_shift_presets_v12.py",
+      "tests/test_constraints.py",
+      "tests/test_ccac_adapter.py",
+      "tests/test_shift_envs.py",
+      "tests/test_shiftsafe_stage5_boundary.py",
+      "tests/test_ccac_hvac_v3.py",
+      "tests/test_splits.py",
+      "tests/test_shiftsafe_stage5_synthetic_export.py",
+      "tests/test_bc_selection.py",
+      "tests/test_mixed_datasets.py",
+      "tests/test_bc.py",
+      "tests/test_td3bc.py",
+      "tests/test_shiftsafe_stage6_freeze.py",
+      "scripts/smoke_test.py",
+      "scripts/evaluate_cpq_v1_final_test.py",
+      "references/shiftsafe_v1/CCAC/DSRL/dsrl/test.py",
+      "results/cpq_v1_test_protocol_v1.json",
+      "results/td3bc_v1_test_SHA256SUMS",
+      "results/bc_v1_test_SHA256SUMS",
+      "results/iql_v1_test_SHA256SUMS",
+      "results/CPQ_V1_FINAL_TEST_INPUTS_SHA256SUMS",
+      "results/cql_v2_test_protocol_v1.json",
+      "results/CPQ_V1_FINAL_TEST_CODE_SHA256SUMS",
+      "results/cpq_v1/high_seed1/checkpoint_final.pt",
+      "results/cpq_v1/medium_seed2/checkpoint_final.pt",
+      "results/cpq_v1/low_seed0/checkpoint_final.pt",
+      "results/cpq_v1/high_seed3/checkpoint_final.pt",
+      "results/cpq_v1/high_seed4/checkpoint_final.pt",
+      "results/cpq_v1/low_seed4/checkpoint_final.pt",
+      "results/cpq_v1/high_seed0/checkpoint_final.pt",
+      "results/cpq_v1/medium_seed3/checkpoint_final.pt",
+      "results/cpq_v1/high_seed2/checkpoint_final.pt",
+      "results/cpq_v1/low_seed3/checkpoint_final.pt",
+      "results/cpq_v1/medium_seed4/checkpoint_final.pt",
+      "results/cpq_v1/medium_seed1/checkpoint_final.pt",
+      "results/cpq_v1/low_seed1/checkpoint_final.pt",
+      "results/cpq_v1/low_seed2/checkpoint_final.pt",
+      "results/cpq_v1/medium_seed0/checkpoint_final.pt",
+      "results/ccac_v1/high_seed0/final_model.pt",
+      "results/iql_v1_test/high_seed1/summary.csv",
+      "results/iql_v1_test/high_seed1/episode_metrics.csv",
+      "results/iql_v1_test/high_seed1/manifest.json",
+      "results/iql_v1_test/medium_seed2/summary.csv",
+      "results/iql_v1_test/medium_seed2/episode_metrics.csv",
+      "results/iql_v1_test/medium_seed2/manifest.json",
+      "results/iql_v1_test/low_seed0/summary.csv",
+      "results/iql_v1_test/low_seed0/episode_metrics.csv",
+      "results/iql_v1_test/low_seed0/manifest.json",
+      "results/iql_v1_test/high_seed3/summary.csv",
+      "results/iql_v1_test/high_seed3/episode_metrics.csv",
+      "results/iql_v1_test/high_seed3/manifest.json",
+      "results/iql_v1_test/high_seed4/summary.csv",
+      "results/iql_v1_test/high_seed4/episode_metrics.csv",
+      "results/iql_v1_test/high_seed4/manifest.json",
+      "results/iql_v1_test/low_seed4/summary.csv",
+      "results/iql_v1_test/low_seed4/episode_metrics.csv",
+      "results/iql_v1_test/low_seed4/manifest.json",
+      "results/iql_v1_test/high_seed0/summary.csv",
+      "results/iql_v1_test/high_seed0/episode_metrics.csv",
+      "results/iql_v1_test/high_seed0/manifest.json",
+      "results/iql_v1_test/medium_seed3/summary.csv",
+      "results/iql_v1_test/medium_seed3/episode_metrics.csv",
+      "results/iql_v1_test/medium_seed3/manifest.json",
+      "results/iql_v1_test/high_seed2/summary.csv",
+      "results/iql_v1_test/high_seed2/episode_metrics.csv",
+      "results/iql_v1_test/high_seed2/manifest.json",
+      "results/iql_v1_test/low_seed3/summary.csv",
+      "results/iql_v1_test/low_seed3/episode_metrics.csv",
+      "results/iql_v1_test/low_seed3/manifest.json",
+      "results/iql_v1_test/medium_seed4/summary.csv",
+      "results/iql_v1_test/medium_seed4/episode_metrics.csv",
+      "results/iql_v1_test/medium_seed4/manifest.json",
+      "results/iql_v1_test/medium_seed1/summary.csv",
+      "results/iql_v1_test/medium_seed1/episode_metrics.csv",
+      "results/iql_v1_test/medium_seed1/manifest.json",
+      "results/iql_v1_test/low_seed1/summary.csv",
+      "results/iql_v1_test/low_seed1/episode_metrics.csv",
+      "results/iql_v1_test/low_seed1/manifest.json",
+      "results/iql_v1_test/low_seed2/summary.csv",
+      "results/iql_v1_test/low_seed2/episode_metrics.csv",
+      "results/iql_v1_test/low_seed2/manifest.json",
+      "results/iql_v1_test/medium_seed0/summary.csv",
+      "results/iql_v1_test/medium_seed0/episode_metrics.csv",
+      "results/iql_v1_test/medium_seed0/manifest.json",
+      "results/cql_v2_test_v1/CQL_V2_FINAL_TEST_15MODEL_MANIFEST_SHA256SUMS",
+      "results/cql_v2_test_v1/high_seed1/summary.csv",
+      "results/cql_v2_test_v1/high_seed1/episode_metrics.csv",
+      "results/cql_v2_test_v1/high_seed1/manifest.json",
+      "results/cql_v2_test_v1/high_seed1/SHA256SUMS",
+      "results/cql_v2_test_v1/medium_seed2/summary.csv",
+      "results/cql_v2_test_v1/medium_seed2/episode_metrics.csv",
+      "results/cql_v2_test_v1/medium_seed2/manifest.json",
+      "results/cql_v2_test_v1/medium_seed2/SHA256SUMS",
+      "results/cql_v2_test_v1/low_seed0/summary.csv",
+      "results/cql_v2_test_v1/low_seed0/episode_metrics.csv",
+      "results/cql_v2_test_v1/low_seed0/manifest.json",
+      "results/cql_v2_test_v1/low_seed0/SHA256SUMS",
+      "results/cql_v2_test_v1/high_seed3/summary.csv",
+      "results/cql_v2_test_v1/high_seed3/episode_metrics.csv",
+      "results/cql_v2_test_v1/high_seed3/manifest.json",
+      "results/cql_v2_test_v1/high_seed3/SHA256SUMS",
+      "results/cql_v2_test_v1/high_seed4/summary.csv",
+      "results/cql_v2_test_v1/high_seed4/episode_metrics.csv",
+      "results/cql_v2_test_v1/high_seed4/manifest.json",
+      "results/cql_v2_test_v1/high_seed4/SHA256SUMS",
+      "results/cql_v2_test_v1/low_seed4/summary.csv",
+      "results/cql_v2_test_v1/low_seed4/episode_metrics.csv",
+      "results/cql_v2_test_v1/low_seed4/manifest.json",
+      "results/cql_v2_test_v1/low_seed4/SHA256SUMS",
+      "results/cql_v2_test_v1/high_seed0/summary.csv",
+      "results/cql_v2_test_v1/high_seed0/episode_metrics.csv",
+      "results/cql_v2_test_v1/high_seed0/manifest.json",
+      "results/cql_v2_test_v1/high_seed0/SHA256SUMS",
+      "results/cql_v2_test_v1/medium_seed3/summary.csv",
+      "results/cql_v2_test_v1/medium_seed3/episode_metrics.csv",
+      "results/cql_v2_test_v1/medium_seed3/manifest.json",
+      "results/cql_v2_test_v1/medium_seed3/SHA256SUMS",
+      "results/cql_v2_test_v1/high_seed2/summary.csv",
+      "results/cql_v2_test_v1/high_seed2/episode_metrics.csv",
+      "results/cql_v2_test_v1/high_seed2/manifest.json",
+      "results/cql_v2_test_v1/high_seed2/SHA256SUMS",
+      "results/cql_v2_test_v1/low_seed3/summary.csv",
+      "results/cql_v2_test_v1/low_seed3/episode_metrics.csv",
+      "results/cql_v2_test_v1/low_seed3/manifest.json",
+      "results/cql_v2_test_v1/low_seed3/SHA256SUMS",
+      "results/cql_v2_test_v1/medium_seed4/summary.csv",
+      "results/cql_v2_test_v1/medium_seed4/episode_metrics.csv",
+      "results/cql_v2_test_v1/medium_seed4/manifest.json",
+      "results/cql_v2_test_v1/medium_seed4/SHA256SUMS",
+      "results/cql_v2_test_v1/medium_seed1/summary.csv",
+      "results/cql_v2_test_v1/medium_seed1/episode_metrics.csv",
+      "results/cql_v2_test_v1/medium_seed1/manifest.json",
+      "results/cql_v2_test_v1/medium_seed1/SHA256SUMS",
+      "results/cql_v2_test_v1/logs/medium_seed2.log",
+      "results/cql_v2_test_v1/logs/medium_seed3.log",
+      "results/cql_v2_test_v1/logs/high_seed0.log",
+      "results/cql_v2_test_v1/logs/high_seed4.log",
+      "results/cql_v2_test_v1/logs/high_seed1.log",
+      "results/cql_v2_test_v1/logs/medium_seed0.log",
+      "results/cql_v2_test_v1/logs/medium_seed1.log",
+      "results/cql_v2_test_v1/logs/medium_seed4.log",
+      "results/cql_v2_test_v1/logs/low_seed1.log",
+      "results/cql_v2_test_v1/logs/low_seed3.log",
+      "results/cql_v2_test_v1/logs/low_seed4.log",
+      "results/cql_v2_test_v1/logs/high_seed3.log",
+      "results/cql_v2_test_v1/logs/low_seed0.log",
+      "results/cql_v2_test_v1/logs/high_seed2.log",
+      "results/cql_v2_test_v1/logs/low_seed2.log",
+      "results/cql_v2_test_v1/low_seed1/summary.csv",
+      "results/cql_v2_test_v1/low_seed1/episode_metrics.csv",
+      "results/cql_v2_test_v1/low_seed1/manifest.json",
+      "results/cql_v2_test_v1/low_seed1/SHA256SUMS",
+      "results/cql_v2_test_v1/low_seed2/summary.csv",
+      "results/cql_v2_test_v1/low_seed2/episode_metrics.csv",
+      "results/cql_v2_test_v1/low_seed2/manifest.json",
+      "results/cql_v2_test_v1/low_seed2/SHA256SUMS",
+      "results/cql_v2_test_v1/medium_seed0/summary.csv",
+      "results/cql_v2_test_v1/medium_seed0/episode_metrics.csv",
+      "results/cql_v2_test_v1/medium_seed0/manifest.json",
+      "results/cql_v2_test_v1/medium_seed0/SHA256SUMS",
+      "results/cpq_v1_pretraining_audit/candidate1/test_cpq_v1.py",
+      "results/bc_v1_test/high_seed1/summary.csv",
+      "results/bc_v1_test/high_seed1/episode_metrics.csv",
+      "results/bc_v1_test/high_seed1/manifest.json",
+      "results/bc_v1_test/medium_seed2/summary.csv",
+      "results/bc_v1_test/medium_seed2/episode_metrics.csv",
+      "results/bc_v1_test/medium_seed2/manifest.json",
+      "results/bc_v1_test/low_seed0/summary.csv",
+      "results/bc_v1_test/low_seed0/episode_metrics.csv",
+      "results/bc_v1_test/low_seed0/manifest.json",
+      "results/bc_v1_test/high_seed3/summary.csv",
+      "results/bc_v1_test/high_seed3/episode_metrics.csv",
+      "results/bc_v1_test/high_seed3/manifest.json",
+      "results/bc_v1_test/high_seed4/summary.csv",
+      "results/bc_v1_test/high_seed4/episode_metrics.csv",
+      "results/bc_v1_test/high_seed4/manifest.json",
+      "results/bc_v1_test/low_seed4/summary.csv",
+      "results/bc_v1_test/low_seed4/episode_metrics.csv",
+      "results/bc_v1_test/low_seed4/manifest.json",
+      "results/bc_v1_test/high_seed0/summary.csv",
+      "results/bc_v1_test/high_seed0/episode_metrics.csv",
+      "results/bc_v1_test/high_seed0/manifest.json",
+      "results/bc_v1_test/medium_seed3/summary.csv",
+      "results/bc_v1_test/medium_seed3/episode_metrics.csv",
+      "results/bc_v1_test/medium_seed3/manifest.json",
+      "results/bc_v1_test/high_seed2/summary.csv",
+      "results/bc_v1_test/high_seed2/episode_metrics.csv"
+    ],
+    "source_py_files_read": 117
+  },
+  "known_limitations": [
+    "Git/history file names and metadata do not prove a file was or was not read.",
+    "Untracked/deleted files, remote jobs, interactive sessions, outside-repo experiments, and shell history are not exhaustively audited.",
+    "The proposed candidate days may have appeared in earlier studies not captured here.",
+    "Review flagged signals manually before locking or running any confirmatory evaluation."
+  ],
+  "metadata_review_signals": [
+    {
+      "path": "results/shiftsafe_v1e_iid_deadband_headroom_v1/manifest.json",
+      "signals": [
+        {
+          "field": "final_test_used",
+          "type": "declared_test_usage",
+          "value": false
+        },
+        {
+          "field": "role",
+          "type": "reserved_split_or_role",
+          "value": "IID validation-only deadband energy-headroom diagnostic; not a final controller-selection run"
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_v1d_iid_energy_accounting_v1/manifest.json",
+      "signals": [
+        {
+          "field": "final_test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/shifts_v1_smoke/manifest.json",
+      "signals": [
+        {
+          "days": [
+            6,
+            13,
+            19
+          ],
+          "field": "test_day_seeds",
+          "type": "candidate_day_overlap_in_metadata"
+        }
+      ]
+    },
+    {
+      "path": "results/shifts_v1_2_calibration/manifest.json",
+      "signals": [
+        {
+          "days": [
+            6,
+            99,
+            166,
+            266
+          ],
+          "field": "test_day_seeds",
+          "type": "candidate_day_overlap_in_metadata"
+        }
+      ]
+    },
+    {
+      "path": "results/shifts_v1_1_calibration/manifest.json",
+      "signals": [
+        {
+          "days": [
+            6,
+            99,
+            166,
+            266
+          ],
+          "field": "test_day_seeds",
+          "type": "candidate_day_overlap_in_metadata"
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_stage4b_capacity_metadata_smoke_v1/manifest.json",
+      "signals": [
+        {
+          "field": "test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_v1c_iid_residual_headroom_v1/manifest.json",
+      "signals": [
+        {
+          "field": "final_test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_stage5_capacity_boundary_smoke_v1/manifest.json",
+      "signals": [
+        {
+          "field": "test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_v1b_broad_validation_v1/manifest.json",
+      "signals": [
+        {
+          "field": "role",
+          "type": "reserved_split_or_role",
+          "value": "broad held-out validation; not final test"
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_stage4b_capacity_metadata_full_v1/manifest.json",
+      "signals": [
+        {
+          "field": "test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_v1g_capacity_gated_deadband_validation_v1/manifest.json",
+      "signals": [
+        {
+          "field": "final_test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/shift_benchmark_v1/manifest.json",
+      "signals": [
+        {
+          "days": [
+            6,
+            13,
+            19,
+            86,
+            93,
+            99,
+            166,
+            173,
+            179,
+            266,
+            273,
+            279
+          ],
+          "field": "test_day_seeds",
+          "type": "candidate_day_overlap_in_metadata"
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_v1f_broad_deadband_validation_v1/manifest.json",
+      "signals": [
+        {
+          "field": "final_test_used",
+          "type": "declared_test_usage",
+          "value": false
+        },
+        {
+          "field": "role",
+          "type": "reserved_split_or_role",
+          "value": "broad validation selection for deadband performance layer; not final test"
+        }
+      ]
+    },
+    {
+      "path": "results/shiftsafe_stage5_capacity_boundary_full_v1/manifest.json",
+      "signals": [
+        {
+          "field": "test_used",
+          "type": "declared_test_usage",
+          "value": false
+        }
+      ]
+    },
+    {
+      "path": "results/ccac_v3ae_simulator_smoke_v1/manifest.json",
+      "signals": [
+        {
+          "field": "role",
+          "type": "reserved_split_or_role",
+          "value": "diagnostic simulator smoke; not frozen final benchmark"
+        }
+      ]
+    }
+  ],
+  "repo": "/home/ar9ov/rl/shiftsafe-energy",
+  "scope": "source plus non-reserved JSON metadata; all other paths inspected by name only",
+  "source_pattern_hits": [
+    {
+      "path": "tools/build_ccac_hvac_v3a_full_runner.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1c_iid_residual_headroom.py",
+      "pattern_counts": {
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3b_cost_scale_preflight.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3j_policy_aware_ood_cost.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_hvac_v3a_frozen.py",
+      "pattern_counts": {
+        "test_days_literal": 5
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3g_policy_ood_coverage_audit.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1g_capacity_gated_deadband_validation.py",
+      "pattern_counts": {
+        "test_days_literal": 1,
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v1_sentinel_behavior.py",
+      "pattern_counts": {
+        "test_days_literal": 9
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3d_aggregation_ablation.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1f_broad_deadband_validation.py",
+      "pattern_counts": {
+        "test_days_literal": 1,
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_stage5_capacity_boundary.py",
+      "pattern_counts": {
+        "test_days_literal": 1,
+        "test_execution_reference": 1,
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/freeze_ccac_hvac_v3a_protocol.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "tools/run_cpq_v1_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 3,
+        "test_execution_reference": 3
+      }
+    },
+    {
+      "path": "tools/audit_ccac_cost_semantic_mismatch.py",
+      "pattern_counts": {
+        "test_days_literal": 5
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3b_target_actor_sentinel.py",
+      "pattern_counts": {
+        "test_days_literal": 5
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1d_iid_energy_accounting.py",
+      "pattern_counts": {
+        "test_days_literal": 1,
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3o_ongoing_bc_actor_pilot.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3i_cost_ood_strength_sweep.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3ab_zero_budget_bellman_anchor_audit.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1_bias_corrected_anchor.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tools/audit_cpq_v1_run.py",
+      "pattern_counts": {
+        "test_days_literal": 2,
+        "test_execution_reference": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_v1_frozen.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3e_mean_ood_pilot.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3a_checkpoint_postmortem.py",
+      "pattern_counts": {
+        "test_days_literal": 8
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3m_cost_lr_actor_pilot.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3l_cost_critic_lr_sweep.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v1_critic_fit.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3k_bounded_policy_ood.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3r_qclag_lr_sweep.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_stage4b_capacity_metadata_validation.py",
+      "pattern_counts": {
+        "test_execution_reference": 1,
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/run_ccac_v1_scaled_safety_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3aa_zero_budget_critic_audit.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3z_same_cohort_stochastic_audit.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_ccac_v1_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tools/run_ccac_v1_safety_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1b_broad_validation.py",
+      "pattern_counts": {
+        "test_days_literal": 4,
+        "test_split_reference": 4
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3h_first_cost_update_competition.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3b_cost_bellman_mechanism.py",
+      "pattern_counts": {
+        "test_days_literal": 7
+      }
+    },
+    {
+      "path": "tools/run_ccac_hvac_v3_joint_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 9
+      }
+    },
+    {
+      "path": "tools/run_ccac_v3f_actor_lag_scale_pilot.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v1_reward_support.py",
+      "pattern_counts": {
+        "test_days_literal": 6
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3c_generator_regularizer_preflight.py",
+      "pattern_counts": {
+        "test_days_literal": 5
+      }
+    },
+    {
+      "path": "tools/audit_ccac_v3c_multibatch_head_gradient.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tools/run_ccac_hvac_v2_joint_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 9
+      }
+    },
+    {
+      "path": "tools/run_shiftsafe_v1e_iid_deadband_headroom.py",
+      "pattern_counts": {
+        "test_split_reference": 1
+      }
+    },
+    {
+      "path": "tools/run_ccac_hvac_v3a_bellman_only_smoke.py",
+      "pattern_counts": {
+        "test_days_literal": 9
+      }
+    },
+    {
+      "path": "tools/run_cpq_v1_frozen.py",
+      "pattern_counts": {
+        "test_days_literal": 3,
+        "test_execution_reference": 4
+      }
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tests/test_cpq_v1.py",
+      "pattern_counts": {
+        "test_days_literal": 7
+      }
+    },
+    {
+      "path": "tests/test_ccac_hvac_v2.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tests/test_iql.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "tests/test_ccac_reference_compat.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tests/test_ccac_hvac_v3a_bellman_only.py",
+      "pattern_counts": {
+        "test_days_literal": 5
+      }
+    },
+    {
+      "path": "tests/test_cql_v2.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tests/test_shiftsafe_stage7_split_provenance.py",
+      "pattern_counts": {
+        "test_days_literal": 1,
+        "test_split_reference": 3
+      }
+    },
+    {
+      "path": "tests/test_shift_presets_v12.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "tests/test_constraints.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "tests/test_ccac_adapter.py",
+      "pattern_counts": {
+        "test_days_literal": 7
+      }
+    },
+    {
+      "path": "tests/test_ccac_hvac_v3.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tests/test_splits.py",
+      "pattern_counts": {
+        "test_split_reference": 4
+      }
+    },
+    {
+      "path": "tests/test_shiftsafe_stage5_synthetic_export.py",
+      "pattern_counts": {
+        "test_execution_reference": 1
+      }
+    },
+    {
+      "path": "tests/test_bc.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "tests/test_td3bc.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "tests/test_shiftsafe_stage6_freeze.py",
+      "pattern_counts": {
+        "test_execution_reference": 1
+      }
+    },
+    {
+      "path": "src/shiftsafe/frozen_shift_analysis.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "src/shiftsafe/iql.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "src/shiftsafe/splits.py",
+      "pattern_counts": {
+        "test_days_literal": 1,
+        "test_split_reference": 2
+      }
+    },
+    {
+      "path": "src/shiftsafe/cpq_v1.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "src/shiftsafe/ccac_adapter.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "src/shiftsafe/cql_v2.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    },
+    {
+      "path": "src/shiftsafe/td3bc.py",
+      "pattern_counts": {
+        "test_days_literal": 2
+      }
+    },
+    {
+      "path": "src/shiftsafe/bc.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "src/shiftsafe/shift_envs.py",
+      "pattern_counts": {
+        "test_days_literal": 4
+      }
+    },
+    {
+      "path": "src/shiftsafe/ccac_hvac_v3.py",
+      "pattern_counts": {
+        "test_days_literal": 1
+      }
+    },
+    {
+      "path": "src/shiftsafe/cql.py",
+      "pattern_counts": {
+        "test_days_literal": 3
+      }
+    }
+  ],
+  "stage7_report_sha256": "056eb42f3533fa273331d4f1f0bc64ef2a0c905bcb70fdd3394fb35fcd8c5ce0",
+  "stage7_report_status": "PASS_KNOWN_DEVELOPMENT_SPLITS_HISTORY_UNVERIFIED",
+  "status": "HISTORICAL_INDEPENDENCE_STILL_UNVERIFIED",
+  "test_or_final_result_contents_opened": false,
+  "tool": "ShiftSafe Stage 8 historical provenance scan v1"
+}

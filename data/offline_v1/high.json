@@ -1,0 +1,41 @@
+{
+  "action_shape": [
+    6
+  ],
+  "assignment_seed": 202610073,
+  "behavior_episode_counts": {
+    "random": 13,
+    "thermostat_kp_0.05": 51,
+    "thermostat_kp_0.25": 179,
+    "thermostat_kp_0.35": 13
+  },
+  "building": "OfficeSmall",
+  "comfort_band_c": 2.0,
+  "cost_aggregation": "mean",
+  "dataset_version": "offline_v1",
+  "environment": "SustainGym BuildingEnv",
+  "episode_len": 288,
+  "location": "Tucson",
+  "mixture_name": "high",
+  "mixture_weights": {
+    "random": 0.05,
+    "thermostat_kp_0.05": 0.2,
+    "thermostat_kp_0.25": 0.7,
+    "thermostat_kp_0.35": 0.05
+  },
+  "num_transitions": 73728,
+  "observation_shape": [
+    10
+  ],
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.43",
+  "python": "3.11.17",
+  "schedule_file": "high_schedule.csv",
+  "split_manifest_file": "split_manifest.json",
+  "split_scheme": "interleaved_mod20_v1",
+  "target_c": 22.0,
+  "test_day_count": 54,
+  "train_day_count": 256,
+  "train_days_only": true,
+  "validation_day_count": 55,
+  "weather": "Hot_Dry"
+}

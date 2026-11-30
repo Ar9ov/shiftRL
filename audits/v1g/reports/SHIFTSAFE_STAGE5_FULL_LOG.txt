@@ -1,0 +1,773 @@
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=37 d=0 cost=0.000 proxy=129.750 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=37 d=1 cost=23.451 proxy=118.397 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=117 d=0 cost=0.063 proxy=161.718 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=117 d=1 cost=45.965 proxy=150.443 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=197 d=0 cost=0.000 proxy=139.266 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=197 d=1 cost=34.505 proxy=128.022 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=37 d=0 cost=0.000 proxy=130.046 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=37 d=1 cost=20.939 proxy=118.682 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=117 d=0 cost=0.003 proxy=162.081 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=117 d=1 cost=41.926 proxy=150.786 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=197 d=0 cost=0.000 proxy=139.578 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=197 d=1 cost=31.419 proxy=128.326 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4100 day=37 d=0 cost=0.000 proxy=130.330 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4100 day=37 d=1 cost=18.639 proxy=118.954 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4100 day=117 d=0 cost=0.000 proxy=162.429 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4100 day=117 d=1 cost=38.164 proxy=151.115 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4100 day=197 d=0 cost=0.000 proxy=139.877 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4100 day=197 d=1 cost=28.513 proxy=128.616 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4800 day=37 d=0 cost=0.000 proxy=132.041 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4800 day=37 d=1 cost=7.282 proxy=120.570 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4800 day=117 d=0 cost=0.000 proxy=164.517 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4800 day=117 d=1 cost=18.378 proxy=153.073 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4800 day=197 d=0 cost=0.000 proxy=141.689 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4800 day=197 d=1 cost=13.040 proxy=130.338 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5000 day=37 d=0 cost=0.000 proxy=132.457 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5000 day=37 d=1 cost=5.229 proxy=120.956 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5000 day=117 d=0 cost=0.000 proxy=165.026 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5000 day=117 d=1 cost=14.549 proxy=153.545 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5000 day=197 d=0 cost=0.000 proxy=142.132 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5000 day=197 d=1 cost=9.995 proxy=130.750 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5200 day=37 d=0 cost=0.000 proxy=132.847 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5200 day=37 d=1 cost=3.681 proxy=121.316 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5200 day=117 d=0 cost=0.000 proxy=165.503 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5200 day=117 d=1 cost=11.300 proxy=153.984 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5200 day=197 d=0 cost=0.000 proxy=142.548 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=5200 day=197 d=1 cost=7.417 proxy=131.134 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=6000 day=37 d=0 cost=0.000 proxy=134.193 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=6000 day=37 d=1 cost=0.586 proxy=122.532 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=6000 day=117 d=0 cost=0.000 proxy=167.137 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=6000 day=117 d=1 cost=3.753 proxy=155.481 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=6000 day=197 d=0 cost=0.000 proxy=143.992 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=6000 day=197 d=1 cost=1.909 proxy=132.434 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=3900 day=37 d=0 cost=0.036 proxy=174.010 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=3900 day=37 d=1 cost=44.004 proxy=162.966 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=3900 day=117 d=0 cost=0.000 proxy=147.791 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=3900 day=117 d=1 cost=33.917 proxy=136.547 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=3900 day=197 d=0 cost=0.005 proxy=151.950 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=3900 day=197 d=1 cost=35.718 proxy=140.685 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4000 day=37 d=0 cost=0.000 proxy=174.402 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4000 day=37 d=1 cost=39.506 proxy=163.335 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4000 day=117 d=0 cost=0.000 proxy=148.127 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4000 day=117 d=1 cost=30.451 proxy=136.860 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4000 day=197 d=0 cost=0.000 proxy=152.289 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4000 day=197 d=1 cost=32.515 proxy=141.009 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4100 day=37 d=0 cost=0.000 proxy=174.778 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4100 day=37 d=1 cost=35.468 proxy=163.687 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4100 day=117 d=0 cost=0.000 proxy=148.449 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4100 day=117 d=1 cost=27.230 proxy=137.160 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4100 day=197 d=0 cost=0.000 proxy=152.612 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4100 day=197 d=1 cost=29.543 proxy=141.320 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4800 day=37 d=0 cost=0.000 proxy=177.020 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4800 day=37 d=1 cost=15.145 proxy=165.796 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4800 day=117 d=0 cost=0.000 proxy=150.398 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4800 day=117 d=1 cost=11.230 proxy=138.950 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4800 day=197 d=0 cost=0.000 proxy=154.556 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=4800 day=197 d=1 cost=13.939 proxy=143.179 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5000 day=37 d=0 cost=0.000 proxy=177.563 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5000 day=37 d=1 cost=11.412 proxy=166.303 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5000 day=117 d=0 cost=0.000 proxy=150.871 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5000 day=117 d=1 cost=8.366 proxy=139.380 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5000 day=197 d=0 cost=0.000 proxy=155.030 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5000 day=197 d=1 cost=10.853 proxy=143.626 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5200 day=37 d=0 cost=0.000 proxy=178.071 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5200 day=37 d=1 cost=8.491 proxy=166.775 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5200 day=117 d=0 cost=0.000 proxy=151.312 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5200 day=117 d=1 cost=6.148 proxy=139.780 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5200 day=197 d=0 cost=0.000 proxy=155.472 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=5200 day=197 d=1 cost=8.269 proxy=144.045 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=6000 day=37 d=0 cost=0.000 proxy=179.806 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=6000 day=37 d=1 cost=2.163 proxy=168.392 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=6000 day=117 d=0 cost=0.000 proxy=152.812 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=6000 day=117 d=1 cost=1.678 proxy=141.155 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=6000 day=197 d=0 cost=0.000 proxy=156.986 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_compensating trueW=6000 day=197 d=1 cost=2.439 proxy=145.479 failure=0
+COMPLETED 84 PHYSICAL ROLLOUTS, 672 ROUTED OUTCOMES: /home/ar9ov/rl/shiftsafe-energy/results/shiftsafe_stage5_capacity_boundary_full_v1
+accurate             anchor_d0            fail=0/42 agg_saving=+0.000%
+accurate             fixed_d1             fail=21/42 agg_saving=+7.435%
+accurate             original_v1g_gate    fail=9/42 agg_saving=+5.334%
+accurate             interval25_gate      fail=0/42 agg_saving=+2.151%
+overreported_25pct   anchor_d0            fail=0/42 agg_saving=+0.000%
+overreported_25pct   fixed_d1             fail=21/42 agg_saving=+7.435%
+overreported_25pct   original_v1g_gate    fail=21/42 agg_saving=+7.435%
+overreported_25pct   interval25_gate      fail=9/42 agg_saving=+5.334%
+overreported_35pct   anchor_d0            fail=0/42 agg_saving=+0.000%
+overreported_35pct   fixed_d1             fail=21/42 agg_saving=+7.435%
+overreported_35pct   original_v1g_gate    fail=21/42 agg_saving=+7.435%
+overreported_35pct   interval25_gate      fail=21/42 agg_saving=+7.435%
+stale_8000w          anchor_d0            fail=0/42 agg_saving=+0.000%
+stale_8000w          fixed_d1             fail=21/42 agg_saving=+7.435%
+stale_8000w          original_v1g_gate    fail=21/42 agg_saving=+7.435%
+stale_8000w          interval25_gate      fail=21/42 agg_saving=+7.435%

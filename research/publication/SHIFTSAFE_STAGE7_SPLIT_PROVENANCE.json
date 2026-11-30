@@ -1,0 +1,104 @@
+{
+  "development_manifests": {
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/manifest.json": {
+      "created_utc": "2026-11-03T22:00:54.577663+00:00",
+      "phase": "full",
+      "role": "development only, new simulator evaluation",
+      "test_used": false
+    },
+    "results/shiftsafe_stage5_capacity_boundary_full_v1/manifest.json": {
+      "created_utc": "2026-11-03T22:27:39.977809+00:00",
+      "phase": "full",
+      "role": "exploratory capacity-boundary diagnostic, not confirmation",
+      "test_used": false
+    }
+  },
+  "errors": [],
+  "final_test_accessed_by_this_audit": false,
+  "frozen_source_hash_checks": {
+    "results/SHIFTSAFE_V1B_SAFETY_BACKBONE_FREEZE_SHA256SUMS": {
+      "actual": "f1886ea7a92c172b362ce751c3253b1f3e22da77732e60b3417925fcc9c4cdd2",
+      "expected": "f1886ea7a92c172b362ce751c3253b1f3e22da77732e60b3417925fcc9c4cdd2",
+      "match": true
+    },
+    "results/shiftsafe_v1b_broad_validation_v1/bias_estimator_best.pt": {
+      "actual": "d7cd96567d294719757bc4c20033dfed607c8c7d41ad80fa85cfa3e0872e9648",
+      "expected": "d7cd96567d294719757bc4c20033dfed607c8c7d41ad80fa85cfa3e0872e9648",
+      "match": true
+    },
+    "src/shiftsafe/shift_envs.py": {
+      "actual": "6c79514768dd10f23a906048909767b830293cc00b28ce5b8552b0f3a0f47284",
+      "expected": "6c79514768dd10f23a906048909767b830293cc00b28ce5b8552b0f3a0f47284",
+      "match": true
+    },
+    "src/shiftsafe/splits.py": {
+      "actual": "d4a28e0978fbaede9f43b1e182e4486d4203987a45154ce6a1b5316137c5c546",
+      "expected": "d4a28e0978fbaede9f43b1e182e4486d4203987a45154ce6a1b5316137c5c546",
+      "match": true
+    },
+    "tools/run_shiftsafe_stage4b_capacity_metadata_validation.py": {
+      "actual": "d54a43a2d530ff46f992f7fc8f9daf5865ea19ed57bb734a71393a7925cdf7c2",
+      "expected": "d54a43a2d530ff46f992f7fc8f9daf5865ea19ed57bb734a71393a7925cdf7c2",
+      "match": true
+    },
+    "tools/run_shiftsafe_stage5_capacity_boundary.py": {
+      "actual": "7bcd02dd745a281737fae28ff0f2c023cfebf172b1654f3402fc317173feb82e",
+      "expected": "7bcd02dd745a281737fae28ff0f2c023cfebf172b1654f3402fc317173feb82e",
+      "match": true
+    },
+    "tools/run_shiftsafe_v1g_capacity_gated_deadband_validation.py": {
+      "actual": "e78be2135502b1d8c1bf5ee5bcbd52e9f8709603d8a10dab5b474ac90683e138",
+      "expected": "e78be2135502b1d8c1bf5ee5bcbd52e9f8709603d8a10dab5b474ac90683e138",
+      "match": true
+    }
+  },
+  "full_historical_independence": "UNVERIFIED",
+  "git_head": "UNVERIFIED",
+  "limitations": [
+    "Historical source branches, notebooks, user shell activity and result directories outside the explicit development allowlist were not inspected.",
+    "Absence of previous final-test access is UNVERIFIED; no final/test artifact was opened by this script.",
+    "Historical reuse of development days in other experiments is UNVERIFIED.",
+    "A final evaluation protocol must be locked before executing any independent test."
+  ],
+  "split_default_args": {
+    "num_days": 365,
+    "period": 20,
+    "test_residues": [
+      6,
+      13,
+      19
+    ],
+    "validation_residues": [
+      3,
+      10,
+      17
+    ]
+  },
+  "split_partition_sizes": {
+    "test": 54,
+    "train": 256,
+    "validation": 55
+  },
+  "stage4b_manifest_days": [
+    10,
+    30,
+    50,
+    70,
+    90,
+    110
+  ],
+  "stage5_physical_days": [
+    37,
+    117,
+    197
+  ],
+  "stage5_preflight_days": [
+    37,
+    117,
+    197
+  ],
+  "stage5_validation_guard_present": true,
+  "stage6_freeze_status": "PASS_DEVELOPMENT_EVIDENCE_FREEZE",
+  "stage6_freeze_zip_sha256": "ff37fe464e6bf131d0ce789d5c52f2a75411b9313c37b95d242166e50cfae0d7",
+  "status": "PASS_KNOWN_DEVELOPMENT_SPLITS_HISTORY_UNVERIFIED"
+}

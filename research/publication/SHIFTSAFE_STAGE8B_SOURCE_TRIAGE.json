@@ -1,0 +1,644 @@
+{
+  "status": "TRIAGE_COMPLETE_MANUAL_REVIEW_REQUIRED",
+  "verdict": "HOLD_CONFIRMATORY_EVALUATION",
+  "prior_stage8_status": "HISTORICAL_INDEPENDENCE_STILL_UNVERIFIED",
+  "candidate_test_days_from_stage8": [
+    6,
+    13,
+    19,
+    86,
+    93,
+    99,
+    166,
+    173,
+    179,
+    266,
+    273,
+    279
+  ],
+  "scope": "read only: four allowlisted manifests; Python source; filenames in three development directories",
+  "excluded": "never read final/test outcome files, metrics CSV, .pt or .npz; no simulator execution",
+  "manifests": [
+    {
+      "path": "results/shifts_v1_smoke/manifest.json",
+      "exists": true,
+      "sha256": "8e180ac276b849854892e9f68cafead5aadb7e37b4c72f2715355406023ddd1d",
+      "top_level_keys": [
+        "comfort_band_c",
+        "definition",
+        "kps",
+        "num_test_days",
+        "primary_generalization_metric",
+        "shifts",
+        "test_day_seeds",
+        "version"
+      ],
+      "relevant_metadata": {
+        "num_test_days": 4,
+        "test_day_seeds": [
+          6,
+          13,
+          19,
+          26
+        ]
+      },
+      "test_day_seeds_are_execution_proof": false
+    },
+    {
+      "path": "results/shifts_v1_1_calibration/manifest.json",
+      "exists": true,
+      "sha256": "24902526268b9e9cf7c0a2448d03ee488f78a7f912bcb812e805a27d7d8c4c0e",
+      "top_level_keys": [
+        "comfort_band_c",
+        "definition",
+        "kps",
+        "num_test_days",
+        "primary_generalization_metric",
+        "shifts",
+        "test_day_sampling",
+        "test_day_seeds",
+        "version"
+      ],
+      "relevant_metadata": {
+        "num_test_days": 12,
+        "test_day_sampling": "evenly_spaced_over_frozen_iid_test_set",
+        "test_day_seeds": [
+          6,
+          39,
+          73,
+          99,
+          133,
+          166,
+          199,
+          233,
+          266,
+          293,
+          326,
+          359
+        ]
+      },
+      "test_day_seeds_are_execution_proof": false
+    },
+    {
+      "path": "results/shifts_v1_2_calibration/manifest.json",
+      "exists": true,
+      "sha256": "373f73c877209547d254b3933cfe16a44b6e584684ab5125d9d069badc667826",
+      "top_level_keys": [
+        "comfort_band_c",
+        "definition",
+        "kps",
+        "num_test_days",
+        "primary_generalization_metric",
+        "shifts",
+        "test_day_sampling",
+        "test_day_seeds",
+        "version"
+      ],
+      "relevant_metadata": {
+        "num_test_days": 12,
+        "test_day_sampling": "evenly_spaced_over_frozen_iid_test_set",
+        "test_day_seeds": [
+          6,
+          39,
+          73,
+          99,
+          133,
+          166,
+          199,
+          233,
+          266,
+          293,
+          326,
+          359
+        ]
+      },
+      "test_day_seeds_are_execution_proof": false
+    },
+    {
+      "path": "results/shift_benchmark_v1/manifest.json",
+      "exists": true,
+      "sha256": "ae48a9b1bab44ed4d7493f054b40ba67ae4182aa67790b23dc2579fbc113e133",
+      "top_level_keys": [
+        "comfort_band_c",
+        "definition",
+        "kps",
+        "num_test_days",
+        "primary_generalization_metric",
+        "shift_engine_version",
+        "shifts",
+        "status",
+        "test_day_sampling",
+        "test_day_seeds",
+        "version"
+      ],
+      "relevant_metadata": {
+        "num_test_days": 54,
+        "test_day_sampling": "evenly_spaced_over_frozen_iid_test_set",
+        "test_day_seeds": {
+          "kind": "list",
+          "length": 54,
+          "not_expanded": true
+        }
+      },
+      "test_day_seeds_are_execution_proof": false
+    }
+  ],
+  "source_matches": [
+    {
+      "path": "tools/audit_ccac_v1_critic_fit.py",
+      "line": 853,
+      "patterns": [
+        "test_split"
+      ],
+      "context": [
+        "851:             False,",
+        "852: ",
+        "853:         \"project_test_split\":",
+        "854:             False,",
+        "855: "
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_final_test.py",
+      "line": 73,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "71:     total_episodes = 0",
+        "72: ",
+        "73:     common_test_days = None",
+        "74: ",
+        "75:     for quality in QUALITIES:"
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_final_test.py",
+      "line": 127,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "125:             if len(days) != 54 or len(set(days)) != 54:",
+        "126:                 raise RuntimeError(f\"{name} invalid test-day set\")",
+        "127:             if common_test_days is None:",
+        "128:                 common_test_days = days",
+        "129:             elif days != common_test_days:"
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_final_test.py",
+      "line": 128,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "126:                 raise RuntimeError(f\"{name} invalid test-day set\")",
+        "127:             if common_test_days is None:",
+        "128:                 common_test_days = days",
+        "129:             elif days != common_test_days:",
+        "130:                 raise RuntimeError(f\"{name} test-day mismatch\")"
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_final_test.py",
+      "line": 129,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "127:             if common_test_days is None:",
+        "128:                 common_test_days = days",
+        "129:             elif days != common_test_days:",
+        "130:                 raise RuntimeError(f\"{name} test-day mismatch\")",
+        "131: "
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_final_test.py",
+      "line": 242,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "240:         \"shifts\": EXPECTED_SHIFTS,",
+        "241:         \"num_shifts\": 15,",
+        "242:         \"test_days_per_shift\": 54,",
+        "243:         \"episodes_per_model\": 810,",
+        "244:         \"episodes\": 12150,"
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_final_test.py",
+      "line": 247,
+      "patterns": [
+        "test_day_seeds",
+        "test_days"
+      ],
+      "context": [
+        "245:         \"summary_rows\": 225,",
+        "246:         \"split\": \"test\",",
+        "247:         \"test_day_seeds\": common_test_days,",
+        "248:         \"final_test_protocol_sha256\": EXPECTED_TEST_PROTOCOL_SHA256,",
+        "249:         \"final_test_inputs_manifest_sha256\": EXPECTED_FINAL_TEST_INPUTS_SHA256,"
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_validation.py",
+      "line": 87,
+      "patterns": [
+        "test_split"
+      ],
+      "context": [
+        "85:             if manifest[\"validation_inputs_manifest_sha256\"] != EXPECTED_INPUTS_SHA256:",
+        "86:                 raise RuntimeError(f\"{name} input manifest mismatch\")",
+        "87:             if manifest[\"test_split_access\"] is not False:",
+        "88:                 raise RuntimeError(f\"{name} reports test split access\")",
+        "89:             if manifest[\"shift_evaluation\"] is not False:"
+      ]
+    },
+    {
+      "path": "tools/audit_cpq_v1_validation.py",
+      "line": 159,
+      "patterns": [
+        "test_split"
+      ],
+      "context": [
+        "157:         \"checkpoint_selection\": False,",
+        "158:         \"hyperparameter_changes_from_validation\": False,",
+        "159:         \"test_split_access\": False,",
+        "160:         \"shift_evaluation\": False,",
+        "161:     }"
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1b_broad_validation.py",
+      "line": 129,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "127:         raise RuntimeError(\"split has no final-test field\")",
+        "128: ",
+        "129:     test_days = list(split.test)",
+        "130: ",
+        "131:     overlap = set(val_days) & set(test_days)"
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1b_broad_validation.py",
+      "line": 131,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "129:     test_days = list(split.test)",
+        "130: ",
+        "131:     overlap = set(val_days) & set(test_days)",
+        "132:     if overlap:",
+        "133:         raise RuntimeError("
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1b_broad_validation.py",
+      "line": 145,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "143:     ]",
+        "144: ",
+        "145:     if set(chosen) & set(test_days):",
+        "146:         raise RuntimeError(\"chosen validation days overlap final test days\")",
+        "147: "
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1b_broad_validation.py",
+      "line": 152,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "150:         \"all_validation_days\": [int(x) for x in val_days],",
+        "151:         \"chosen_validation_days\": chosen,",
+        "152:         \"final_test_days\": [int(x) for x in test_days],",
+        "153:     }",
+        "154: "
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1c_iid_residual_headroom.py",
+      "line": 317,
+      "patterns": [
+        "final_test_used"
+      ],
+      "context": [
+        "315:         \"version\": \"shiftsafe_v1c_iid_residual_headroom_v1\",",
+        "316:         \"role\": \"validation-only deterministic residual-headroom probe\",",
+        "317:         \"final_test_used\": False,",
+        "318:         \"frozen_model_sha256\": sha256(FROZEN_MODEL),",
+        "319:         \"freeze_manifest_sha256\": sha256(FREEZE_MANIFEST),"
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1d_iid_energy_accounting.py",
+      "line": 360,
+      "patterns": [
+        "final_test_used"
+      ],
+      "context": [
+        "358:         \"version\": \"shiftsafe_v1d_iid_energy_accounting_v1\",",
+        "359:         \"role\": \"validation-only energy/reward decomposition audit\",",
+        "360:         \"final_test_used\": False,",
+        "361:         \"frozen_model_sha256\": sha256(FROZEN_MODEL),",
+        "362:         \"freeze_manifest_sha256\": sha256(FREEZE_MANIFEST),"
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1e_iid_deadband_headroom.py",
+      "line": 460,
+      "patterns": [
+        "final_test_used"
+      ],
+      "context": [
+        "458:                     \"not a final controller-selection run\"",
+        "459:                 ),",
+        "460:                 \"final_test_used\": False,",
+        "461:                 \"frozen_model_sha256\": sha256(FROZEN_MODEL),",
+        "462:                 \"freeze_manifest_sha256\": sha256(FREEZE_MANIFEST),"
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1f_broad_deadband_validation.py",
+      "line": 547,
+      "patterns": [
+        "final_test_used"
+      ],
+      "context": [
+        "545:             \"not final test\"",
+        "546:         ),",
+        "547:         \"final_test_used\": False,",
+        "548:         \"frozen_backbone_modified\": False,",
+        "549:         \"frozen_model_sha256\": sha256(FROZEN_MODEL),"
+      ]
+    },
+    {
+      "path": "tools/run_shiftsafe_v1g_capacity_gated_deadband_validation.py",
+      "line": 450,
+      "patterns": [
+        "final_test_used"
+      ],
+      "context": [
+        "448:         \"version\": \"shiftsafe_v1g_capacity_gated_deadband_validation_v1\",",
+        "449:         \"role\": \"broad validation of simple mechanistic capacity gate\",",
+        "450:         \"final_test_used\": False,",
+        "451:         \"frozen_backbone_modified\": False,",
+        "452:         \"validation_days\": VALIDATION_DAYS,"
+      ]
+    },
+    {
+      "path": "scripts/build_offline_datasets.py",
+      "line": 56,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "54:         \"train_days\": list(split.train),",
+        "55:         \"validation_days\": list(split.validation),",
+        "56:         \"test_days\": list(split.test),",
+        "57:         \"validation_residues_mod20\": [3, 10, 17],",
+        "58:         \"test_residues_mod20\": [6, 13, 19],"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_bc.py",
+      "line": 99,
+      "patterns": [
+        "test_day_seeds"
+      ],
+      "context": [
+        "97:     else:",
+        "98:         # Test seeds come directly from the already-frozen benchmark artifact.",
+        "99:         day_seeds = [int(x) for x in frozen_manifest[\"test_day_seeds\"]]",
+        "100: ",
+        "101:     day_seeds = evenly_spaced_subset(day_seeds, args.num_days)"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_cpq_v1.py",
+      "line": 276,
+      "patterns": [
+        "test_split"
+      ],
+      "context": [
+        "274:         \"frozen_benchmark_manifest_sha256\": EXPECTED_BENCHMARK_MANIFEST_SHA256,",
+        "275:         \"episode_count\": 55,",
+        "276:         \"test_split_access\": False,",
+        "277:         \"shift_evaluation\": False,",
+        "278:         \"checkpoint_selection\": False,"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_cpq_v1_final_test.py",
+      "line": 153,
+      "patterns": [
+        "test_split"
+      ],
+      "context": [
+        "151:     seed = int(args.seed)",
+        "152: ",
+        "153:     test_seeds = [int(x) for x in protocol[\"test_split\"][\"day_seeds\"]]",
+        "154:     shifts = list(protocol[\"shifts\"])",
+        "155: "
+      ]
+    },
+    {
+      "path": "scripts/evaluate_cql.py",
+      "line": 19,
+      "patterns": [
+        "test_day_seeds"
+      ],
+      "context": [
+        "17:     for s in a.shifts:",
+        "18:         if s not in frozen or SHIFT_PRESETS[s].to_dict()!=frozen[s]: raise ValueError(f'Shift definition drift for {s}')",
+        "19:     split=make_interleaved_day_split(); seeds=list(split.validation) if a.split=='validation' else [int(x) for x in bm['test_day_seeds']]; seeds=evenly_spaced_subset(seeds,a.num_days)",
+        "20:     pname=f'cql_{m[\"dataset_name\"]}_seed{m[\"seed\"]}'; print('policy      :',pname); print('split       :',a.split); print('days        :',len(seeds)); print('day seeds   :',seeds); print()",
+        "21:     eps=[]; sums=[]"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_cql_v2.py",
+      "line": 19,
+      "patterns": [
+        "test_day_seeds"
+      ],
+      "context": [
+        "17:     for s in a.shifts:",
+        "18:         if s not in frozen or SHIFT_PRESETS[s].to_dict()!=frozen[s]: raise ValueError(f'Shift definition drift for {s}')",
+        "19:     split=make_interleaved_day_split(); seeds=list(split.validation) if a.split=='validation' else [int(x) for x in bm['test_day_seeds']]; seeds=evenly_spaced_subset(seeds,a.num_days)",
+        "20:     pname=f'cql_{m[\"dataset_name\"]}_seed{m[\"seed\"]}'; print('policy      :',pname); print('split       :',a.split); print('days        :',len(seeds)); print('day seeds   :',seeds); print()",
+        "21:     eps=[]; sums=[]"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_iql.py",
+      "line": 29,
+      "patterns": [
+        "test_day_seeds"
+      ],
+      "context": [
+        "27:     a=parse_args(); a.output_dir.mkdir(parents=True,exist_ok=True); meta=json.loads((a.checkpoint/'metadata.json').read_text())",
+        "28:     policy=IQLPolicy.load(a.checkpoint,device='cpu'); bm=json.loads(a.benchmark_manifest.read_text()); assert_compat(bm,a.shifts)",
+        "29:     split=make_interleaved_day_split(); seeds=list(split.validation) if a.split=='validation' else [int(x) for x in bm['test_day_seeds']]",
+        "30:     seeds=evenly_spaced_subset(seeds,a.num_days); pname=f\"iql_{meta['dataset_name']}_seed{meta['seed']}\"",
+        "31:     print(f'policy      : {pname}\\nsplit       : {a.split}\\ndays        : {len(seeds)}\\nday seeds   : {seeds}\\n')"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_shifts.py",
+      "line": 79,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "77: ",
+        "78:     split = make_interleaved_day_split()",
+        "79:     test_days = evenly_spaced_subset(list(split.test), args.num_test_days)",
+        "80: ",
+        "81:     print(f\"Frozen IID test days used: {len(test_days)}\")"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_shifts.py",
+      "line": 81,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "79:     test_days = evenly_spaced_subset(list(split.test), args.num_test_days)",
+        "80: ",
+        "81:     print(f\"Frozen IID test days used: {len(test_days)}\")",
+        "82:     print(\"Seeds:\", test_days)",
+        "83:     print()"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_shifts.py",
+      "line": 82,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "80: ",
+        "81:     print(f\"Frozen IID test days used: {len(test_days)}\")",
+        "82:     print(\"Seeds:\", test_days)",
+        "83:     print()",
+        "84: "
+      ]
+    },
+    {
+      "path": "scripts/evaluate_shifts.py",
+      "line": 105,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "103: ",
+        "104:             metrics = []",
+        "105:             for seed in test_days:",
+        "106:                 m = evaluate_policy_episode(",
+        "107:                     env,"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_shifts.py",
+      "line": 174,
+      "patterns": [
+        "test_day_seeds",
+        "test_days"
+      ],
+      "context": [
+        "172:         \"version\": \"shifts_v1_2\",",
+        "173:         \"test_day_sampling\": \"evenly_spaced_over_frozen_iid_test_set\",",
+        "174:         \"test_day_seeds\": test_days,",
+        "175:         \"num_test_days\": len(test_days),",
+        "176:         \"comfort_band_c\": args.comfort_band_c,"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_shifts.py",
+      "line": 175,
+      "patterns": [
+        "test_days"
+      ],
+      "context": [
+        "173:         \"test_day_sampling\": \"evenly_spaced_over_frozen_iid_test_set\",",
+        "174:         \"test_day_seeds\": test_days,",
+        "175:         \"num_test_days\": len(test_days),",
+        "176:         \"comfort_band_c\": args.comfort_band_c,",
+        "177:         \"kps\": args.kps,"
+      ]
+    },
+    {
+      "path": "scripts/evaluate_td3bc.py",
+      "line": 85,
+      "patterns": [
+        "test_day_seeds"
+      ],
+      "context": [
+        "83:         day_seeds = list(split.validation)",
+        "84:     else:",
+        "85:         day_seeds = [int(x) for x in frozen_manifest[\"test_day_seeds\"]]",
+        "86: ",
+        "87:     day_seeds = evenly_spaced_subset(day_seeds, args.num_days)"
+      ]
+    }
+  ],
+  "artifact_names": [
+    {
+      "path": "results/shifts_v1_smoke",
+      "exists": true,
+      "file_names_only": [
+        "results/shifts_v1_smoke/episode_metrics.csv",
+        "results/shifts_v1_smoke/manifest.json",
+        "results/shifts_v1_smoke/summary.csv"
+      ],
+      "listing_limited_to": 100
+    },
+    {
+      "path": "results/shifts_v1_1_calibration",
+      "exists": true,
+      "file_names_only": [
+        "results/shifts_v1_1_calibration/episode_metrics.csv",
+        "results/shifts_v1_1_calibration/manifest.json",
+        "results/shifts_v1_1_calibration/summary.csv"
+      ],
+      "listing_limited_to": 100
+    },
+    {
+      "path": "results/shifts_v1_2_calibration",
+      "exists": true,
+      "file_names_only": [
+        "results/shifts_v1_2_calibration/episode_metrics.csv",
+        "results/shifts_v1_2_calibration/manifest.json",
+        "results/shifts_v1_2_calibration/summary.csv"
+      ],
+      "listing_limited_to": 100
+    }
+  ],
+  "git_metadata_dir_present": false,
+  "questions_for_manual_review": [
+    "Were any test_day_seeds actually simulated in smoke/calibration runs?",
+    "Were outputs for those days inspected or used to tune any shift benchmark configuration?",
+    "Do prior BC/IQL/CQL test folders represent evaluations on this same reserved cohort?",
+    "Can historical commands, archived scripts and execution logs establish no selection on reserved days?",
+    "If not, should confirmation use a freshly registered cohort or independent benchmark?"
+  ],
+  "limitations": [
+    "Presence of reserved day IDs in metadata does not establish execution.",
+    "Absence of positive declarations cannot establish historical non-use.",
+    "Source text matching cannot establish which paths actually executed.",
+    "Do not reclassify development outcomes as independent confirmation."
+  ]
+}

@@ -1,0 +1,18 @@
+environment:
+  building: OfficeSmall
+  weather: Hot_Dry
+  location: Tucson
+  target_c: 22.0
+  episode_len: 288
+  continuous_action: true
+
+constraint:
+  comfort_band_c: 2.0
+  aggregation: mean
+
+dataset:
+  episodes: 20
+  base_seed: 0
+
+policy:
+  thermostat_kp: 0.35

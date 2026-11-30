@@ -1,0 +1,28 @@
+{
+  "audit_date": "2026-11-04",
+  "outputs": [
+    {
+      "bytes": 1339,
+      "path": "audits/v1g/reports/SHIFTSAFE_STAGE3_PER_SHIFT_2026-11-04.csv",
+      "sha256": "7f18ba8b3106f1a3a09cccd12e80219182eb9288a84786c886ddfd736cb042f0"
+    },
+    {
+      "bytes": 12088,
+      "path": "audits/v1g/reports/SHIFTSAFE_STAGE3_SCIENTIFIC_FINDINGS_2026-11-04.md",
+      "sha256": "bc686a2cfba6763bccd5cc288eb34df2e95fc5aa186d3532c0df6c7947c71a29"
+    },
+    {
+      "bytes": 7225,
+      "path": "audits/v1g/scripts/shiftsafe_stage3_recompute_comparison.py",
+      "sha256": "253dd8f7c93b4a7817d1e72807671fa4149a6a0ff1710ed4a98af6de1aabe74c"
+    },
+    {
+      "bytes": 3111,
+      "path": "research/experiments/SHIFTSAFE_STAGE4_DEV_ONLY_PROTOCOL.md",
+      "sha256": "377bbcf24bf3ed02985a63f44b732b23d2e48317653e76eb341aec0c8002696f"
+    }
+  ],
+  "scope": "read-only development evidence; no holdout/test accessed",
+  "source_zip_stage3_sha256": "a95e1dbe785f3bb326ff7f7900bbb012488a63cb9ed5267c3297a34f19ece640",
+  "source_zip_v1g_sha256": "b22eb9f0bbb9024aafa0ce93d88cc725e3f7ef066d2cb2dbdb3bbb0a00a13173"
+}

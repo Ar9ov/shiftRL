@@ -1,0 +1,289 @@
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 accurate             anchor_d0            d=0 cost=   0.000 effort=  120.962
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 accurate             fixed_d1             d=1 cost=  17.738 effort=  109.511
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 accurate             original_v1g_gate    d=0 cost=   0.000 effort=  120.962
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 accurate             interval25_gate      d=0 cost=   0.000 effort=  120.962
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 overreported_25pct   anchor_d0            d=0 cost=   0.000 effort=  120.962
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 overreported_25pct   fixed_d1             d=1 cost=  17.738 effort=  109.511
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 overreported_25pct   original_v1g_gate    d=1 cost=  17.738 effort=  109.511
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_adverse         seed= 10 overreported_25pct   interval25_gate      d=0 cost=   0.000 effort=  120.962
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 accurate             anchor_d0            d=0 cost=   0.322 effort=  152.904
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 accurate             fixed_d1             d=1 cost=  34.010 effort=  141.585
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 accurate             original_v1g_gate    d=0 cost=   0.322 effort=  152.904
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 accurate             interval25_gate      d=0 cost=   0.322 effort=  152.904
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 overreported_25pct   anchor_d0            d=0 cost=   0.322 effort=  152.904
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 overreported_25pct   fixed_d1             d=1 cost=  34.010 effort=  141.585
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 overreported_25pct   original_v1g_gate    d=1 cost=  34.010 effort=  141.585
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+compound_compensating    seed= 10 overreported_25pct   interval25_gate      d=0 cost=   0.322 effort=  152.904
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 accurate             anchor_d0            d=0 cost=   0.000 effort=   83.356
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 accurate             fixed_d1             d=1 cost=   1.618 effort=   71.714
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 accurate             original_v1g_gate    d=0 cost=   0.000 effort=   83.356
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 accurate             interval25_gate      d=0 cost=   0.000 effort=   83.356
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 overreported_25pct   anchor_d0            d=0 cost=   0.000 effort=   83.356
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 overreported_25pct   fixed_d1             d=1 cost=   1.618 effort=   71.714
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 overreported_25pct   original_v1g_gate    d=1 cost=   1.618 effort=   71.714
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_50                  seed= 10 overreported_25pct   interval25_gate      d=0 cost=   0.000 effort=   83.356
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 accurate             anchor_d0            d=0 cost=   0.000 effort=   86.081
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 accurate             fixed_d1             d=1 cost=   0.000 effort=   74.178
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 accurate             original_v1g_gate    d=1 cost=   0.000 effort=   74.178
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 accurate             interval25_gate      d=1 cost=   0.000 effort=   74.178
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 overreported_25pct   anchor_d0            d=0 cost=   0.000 effort=   86.081
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 overreported_25pct   fixed_d1             d=1 cost=   0.000 effort=   74.178
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 overreported_25pct   original_v1g_gate    d=1 cost=   0.000 effort=   74.178
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+hvac_75                  seed= 10 overreported_25pct   interval25_gate      d=1 cost=   0.000 effort=   74.178
+COMPLETED 32 NEW DEV EPISODES -> /home/ar9ov/rl/shiftsafe-energy/results/shiftsafe_stage4b_capacity_metadata_smoke_v1

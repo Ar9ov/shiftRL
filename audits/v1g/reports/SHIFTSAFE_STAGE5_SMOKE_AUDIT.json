@@ -1,0 +1,8 @@
+{
+  "derived_gate_records": 32,
+  "errors": [],
+  "phase": "smoke",
+  "physical_rollouts": 4,
+  "status": "PASS_CSV_AUDIT",
+  "summary_rows": 16
+}

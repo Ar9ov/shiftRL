@@ -1,0 +1,12 @@
+test_bounded_error_does_not_switch_at_or_below_4000 (test_shiftsafe_stage5_boundary.TestStage5Boundary.test_bounded_error_does_not_switch_at_or_below_4000) ... ok
+test_duplicate_physical_records_rejected (test_shiftsafe_stage5_boundary.TestStage5Boundary.test_duplicate_physical_records_rejected) ... ok
+test_physical_routing_and_summaries (test_shiftsafe_stage5_boundary.TestStage5Boundary.test_physical_routing_and_summaries) ... ok
+test_report_errors_and_stale_telemetry (test_shiftsafe_stage5_boundary.TestStage5Boundary.test_report_errors_and_stale_telemetry) ... ok
+test_strict_switch_points (test_shiftsafe_stage5_boundary.TestStage5Boundary.test_strict_switch_points) ... ok
+test_physical_episode_can_run_without_real_environment (test_shiftsafe_stage5_synthetic_export.TestSyntheticExport.test_physical_episode_can_run_without_real_environment) ... ok
+test_roundtrip_smoke_artifact_audit (test_shiftsafe_stage5_synthetic_export.TestSyntheticExport.test_roundtrip_smoke_artifact_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.047s
+
+OK

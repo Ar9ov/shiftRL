@@ -1,0 +1,4 @@
+services:
+  worker:
+    build:
+      dockerfile: ../../research/publication/boptest_worker_reliable.Dockerfile

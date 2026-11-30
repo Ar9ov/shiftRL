@@ -1,0 +1,243 @@
+{
+  "additional_proxy_vs_fixed_1c_in_all_low_capacity_episodes_kwh": 213.97784439722702,
+  "fixed_1c_failures_among_low_capacity_episodes": 11,
+  "gate_active_1c_episodes": 72,
+  "gate_anchor_0c_episodes": 18,
+  "gate_equals_F_fixed_or_anchor_every_recorded_metric": true,
+  "inputs": {
+    "results/shiftsafe_v1f_broad_deadband_validation_v1/episode_metrics.csv": "a801dc6cc0036c6f9cf86635acc688f679ecc7fb3bb1bc648fefcef93f6306e6",
+    "results/shiftsafe_v1g_capacity_gated_deadband_validation_v1/episode_metrics.csv": "a1a25600e6e16fd8fe367139e720820396b2049c0413d086cd26eb0b239ceaf0"
+  },
+  "low_capacity_episodes_where_fixed_1c_was_under_budget": 7,
+  "matched_pairs": 90,
+  "number_of_shift_families": 15,
+  "per_shift": [
+    {
+      "fixed_1c_failures": 6,
+      "fixed_1c_max_cost": 43.80824449709852,
+      "fixed_1c_paired_energy_change_pct": -7.621296969219013,
+      "gated_failures": 0,
+      "gated_max_cost": 0.08541736218614203,
+      "gated_paired_energy_change_pct": 0.0,
+      "max_power_w_per_zone": 4000.0,
+      "selected_deadband_c": 0.0,
+      "shift": "compound_adverse"
+    },
+    {
+      "fixed_1c_failures": 5,
+      "fixed_1c_max_cost": 45.04526564878893,
+      "fixed_1c_paired_energy_change_pct": -7.662670523422681,
+      "gated_failures": 0,
+      "gated_max_cost": 0.5988685021359491,
+      "gated_paired_energy_change_pct": 0.0,
+      "max_power_w_per_zone": 4000.0,
+      "selected_deadband_c": 0.0,
+      "shift": "compound_compensating"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -19.129513378358343,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -19.129513378358343,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "heat_4c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -17.587893064694814,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -17.587893064694814,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "heat_8c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 5.337166593310988,
+      "fixed_1c_paired_energy_change_pct": -19.831987865139137,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": 0.0,
+      "max_power_w_per_zone": 4000.0,
+      "selected_deadband_c": 0.0,
+      "shift": "hvac_50"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -19.91829584645704,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -19.91829584645704,
+      "max_power_w_per_zone": 6000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "hvac_75"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083006524472268,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083006524472268,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "iid"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083014374847657,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083014374847657,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "sensor_bias_m1c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083015179737554,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083015179737554,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "sensor_bias_m2c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083015814169723,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083015814169723,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "sensor_bias_m3c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083013064488316,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083013064488316,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "sensor_bias_p1c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083011553996318,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083011553996318,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "sensor_bias_p2c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.083016701630452,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.083016701630452,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "sensor_bias_p3c"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -12.430370487102701,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -12.430370487102701,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "summer"
+    },
+    {
+      "fixed_1c_failures": 0,
+      "fixed_1c_max_cost": 0.0,
+      "fixed_1c_paired_energy_change_pct": -20.301850993428754,
+      "gated_failures": 0,
+      "gated_max_cost": 0.0,
+      "gated_paired_energy_change_pct": -20.301850993428754,
+      "max_power_w_per_zone": 8000.0,
+      "selected_deadband_c": 1.0,
+      "shift": "winter"
+    }
+  ],
+  "scope": "historical development validation only; not independent confirmatory evidence",
+  "statistics": {
+    "anchor_d0": {
+      "aggregate_energy_change_vs_anchor_pct": 0.0,
+      "budget_failures": 0,
+      "episodes": 90,
+      "episodes_with_any_comfort_cost": 3,
+      "max_cumulative_cost": 0.5988685021359491,
+      "mean_absolute_temperature_deviation_c": 0.3823219588348124,
+      "mean_cumulative_cost": 0.007709880610792206,
+      "mean_energy_proxy_kwh": 84.81575494342384,
+      "mean_paired_energy_change_vs_anchor_pct": 0.0,
+      "mean_violation_step_rate": 0.0021219135802469135,
+      "sum_energy_proxy_kwh": 7633.417944908146
+    },
+    "capacity_gate": {
+      "aggregate_energy_change_vs_anchor_pct": -12.926655547659571,
+      "budget_failures": 0,
+      "episodes": 90,
+      "episodes_with_any_comfort_cost": 3,
+      "max_cumulative_cost": 0.5988685021359491,
+      "mean_absolute_temperature_deviation_c": 1.0356785785885447,
+      "mean_cumulative_cost": 0.007709880610792206,
+      "mean_energy_proxy_kwh": 73.8519144517404,
+      "mean_paired_energy_change_vs_anchor_pct": -15.329934465558926,
+      "mean_violation_step_rate": 0.0021219135802469135,
+      "sum_energy_proxy_kwh": 6646.672300656635
+    },
+    "fixed_d1": {
+      "aggregate_energy_change_vs_anchor_pct": -15.729827677648345,
+      "budget_failures": 11,
+      "episodes": 90,
+      "episodes_with_any_comfort_cost": 15,
+      "max_cumulative_cost": 45.04526564878893,
+      "mean_absolute_temperature_deviation_c": 1.201044427903366,
+      "mean_cumulative_cost": 3.842825313378367,
+      "mean_energy_proxy_kwh": 71.47438284732677,
+      "mean_paired_energy_change_vs_anchor_pct": -17.67099815607765,
+      "mean_violation_step_rate": 0.08996913580246915,
+      "sum_energy_proxy_kwh": 6432.694456259409
+    },
+    "fixed_d1p5": {
+      "aggregate_energy_change_vs_anchor_pct": -22.52745239414541,
+      "budget_failures": 16,
+      "episodes": 90,
+      "episodes_with_any_comfort_cost": 62,
+      "max_cumulative_cost": 131.7713776477629,
+      "mean_absolute_temperature_deviation_c": 1.5831199067537252,
+      "mean_cumulative_cost": 15.449688860196973,
+      "mean_energy_proxy_kwh": 65.708926125809,
+      "mean_paired_energy_change_vs_anchor_pct": -25.171060395701595,
+      "mean_violation_step_rate": 0.3021219135802469,
+      "sum_energy_proxy_kwh": 5913.80335132281
+    }
+  },
+  "warnings": [
+    "The 4 kW/zone switch was chosen after seeing V1-F development failures; this is not an independent validation.",
+    "Observed zero budget exceedances is not a formal safety guarantee.",
+    "Energy is an action-weighted HVAC effort proxy, not metered electricity.",
+    "Power threshold reads a configured environment parameter, not estimated unknown degradation.",
+    "Comfort cost is mean zone degrees Celsius beyond 2 C band per step summed over 288 steps; not direct occupant experience."
+  ]
+}

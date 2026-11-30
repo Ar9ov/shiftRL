@@ -1,0 +1,20 @@
+{
+  "bibliography_entry_count": 13,
+  "controller_or_simulator_executed": false,
+  "final_or_test_results_read": false,
+  "latex_contains_both_figure_paths": true,
+  "missing_files": [],
+  "pdf_sha256": "7bc186cc274802ae271781bbb482a049d4674f62a2a7b694da31eb9746421fb2",
+  "scope": "read only, manuscript paths plus optional Stage 12 local audit status",
+  "source_contains_both_figure_paths": true,
+  "stage12_workstation_claim_check": "PASS_STAGE12_DEVELOPMENT_CLAIM_RECHECK",
+  "status": "TECHNICAL_PREVIEW_PRESENT_HOLD_HUMAN_RELEASE",
+  "submission_authorized": false,
+  "unresolved_author_or_rights_placeholders": {
+    "\\[ADD VERIFIED AUTHOR": 1,
+    "\\[AUTHOR": 2,
+    "\\[AUTHORS MUST DECLARE": 1,
+    "\\[PROPOSED; NOT PUBLIC": 1,
+    "\\[VERIFY": 3
+  }
+}

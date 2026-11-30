@@ -1,0 +1,20 @@
+=================================
+Testing network mode: host
+=================================
+Download attempt 1
+SUCCESS
+Download attempt 2
+SUCCESS
+Download attempt 3
+SUCCESS
+Network test exit code: 0
+=================================
+Testing network mode: bridge
+=================================
+Download attempt 1
+SUCCESS
+Download attempt 2
+SUCCESS
+Download attempt 3
+SUCCESS
+Network test exit code: 0

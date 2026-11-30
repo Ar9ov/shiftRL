@@ -1,0 +1,27 @@
+{
+  "checked_hashes": {
+    "results/SHIFTSAFE_V1B_SAFETY_BACKBONE_FREEZE_SHA256SUMS": "f1886ea7a92c172b362ce751c3253b1f3e22da77732e60b3417925fcc9c4cdd2",
+    "results/SHIFTSAFE_V1G_CANDIDATE_FREEZE_SHA256SUMS": "8 entries verified if no manifest failures",
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/episode_metrics.csv": "b3a94b575707478ebf5bbfaeba245f7415bb986a838e2efacb5dde7f48531f59",
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/manifest.json": "ba93d6415f83f2f56f04ac6546cb4afbe10e0669412de6cde36457756870094f",
+    "results/shiftsafe_stage4b_capacity_metadata_full_v1/summary.csv": "7f65c3539eaddf6c8f21cf62cdcfb792e74bf08c09ce608ecf0daee78377ac71",
+    "results/shiftsafe_v1b_broad_validation_v1/bias_estimator_best.pt": "d7cd96567d294719757bc4c20033dfed607c8c7d41ad80fa85cfa3e0872e9648",
+    "src/shiftsafe/shift_envs.py": "6c79514768dd10f23a906048909767b830293cc00b28ce5b8552b0f3a0f47284",
+    "src/shiftsafe/splits.py": "d4a28e0978fbaede9f43b1e182e4486d4203987a45154ce6a1b5316137c5c546",
+    "tools/run_shiftsafe_stage4b_capacity_metadata_validation.py": "d54a43a2d530ff46f992f7fc8f9daf5865ea19ed57bb734a71393a7925cdf7c2",
+    "tools/run_shiftsafe_v1g_capacity_gated_deadband_validation.py": "e78be2135502b1d8c1bf5ee5bcbd52e9f8709603d8a10dab5b474ac90683e138"
+  },
+  "day_split_note": "Days checked against hash-verified deterministic split defaults; no test files accessed",
+  "errors": [],
+  "historical_dataset_reuse": "UNVERIFIED beyond enumerated development days",
+  "stage5_development_days": [
+    37,
+    117,
+    197
+  ],
+  "status": "PASS_LOCAL_PRECHECK",
+  "warnings": [
+    "No proof of never having used the final/test split in other historical experiments",
+    "Manifest declared test_used=false is not full historical non-access proof"
+  ]
+}

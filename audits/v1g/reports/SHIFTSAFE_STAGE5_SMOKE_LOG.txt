@@ -1,0 +1,53 @@
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=37 d=0 cost=0.000 proxy=129.750 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=3900 day=37 d=1 cost=23.451 proxy=118.397 failure=1
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=37 d=0 cost=0.000 proxy=130.046 failure=0
+############### All Zones from Ground ############
+CORE_ZN  [Zone index]:  0
+PERIMETER_ZN_1  [Zone index]:  1
+PERIMETER_ZN_2  [Zone index]:  2
+PERIMETER_ZN_3  [Zone index]:  3
+PERIMETER_ZN_4  [Zone index]:  4
+ATTIC  [Zone index]:  5
+###################################################
+PHYSICAL shift=compound_adverse trueW=4000 day=37 d=1 cost=20.939 proxy=118.682 failure=1
+COMPLETED 4 PHYSICAL ROLLOUTS, 32 ROUTED OUTCOMES: /home/ar9ov/rl/shiftsafe-energy/results/shiftsafe_stage5_capacity_boundary_smoke_v1
+accurate             anchor_d0            fail=0/2 agg_saving=+0.000%
+accurate             fixed_d1             fail=2/2 agg_saving=+8.744%
+accurate             original_v1g_gate    fail=0/2 agg_saving=+0.000%
+accurate             interval25_gate      fail=0/2 agg_saving=+0.000%
+overreported_25pct   anchor_d0            fail=0/2 agg_saving=+0.000%
+overreported_25pct   fixed_d1             fail=2/2 agg_saving=+8.744%
+overreported_25pct   original_v1g_gate    fail=2/2 agg_saving=+8.744%
+overreported_25pct   interval25_gate      fail=0/2 agg_saving=+0.000%
+overreported_35pct   anchor_d0            fail=0/2 agg_saving=+0.000%
+overreported_35pct   fixed_d1             fail=2/2 agg_saving=+8.744%
+overreported_35pct   original_v1g_gate    fail=2/2 agg_saving=+8.744%
+overreported_35pct   interval25_gate      fail=2/2 agg_saving=+8.744%
+stale_8000w          anchor_d0            fail=0/2 agg_saving=+0.000%
+stale_8000w          fixed_d1             fail=2/2 agg_saving=+8.744%
+stale_8000w          original_v1g_gate    fail=2/2 agg_saving=+8.744%
+stale_8000w          interval25_gate      fail=2/2 agg_saving=+8.744%

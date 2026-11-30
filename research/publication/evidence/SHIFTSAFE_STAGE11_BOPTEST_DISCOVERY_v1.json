@@ -1,0 +1,7 @@
+{
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1016)>",
+  "generated_utc": "2026-11-04T05:55:17.791236+00:00",
+  "independent_evaluation": "NOT RUN",
+  "simulation": "NOT RUN",
+  "status": "BOPTEST_PREFLIGHT_INCOMPLETE"
+}

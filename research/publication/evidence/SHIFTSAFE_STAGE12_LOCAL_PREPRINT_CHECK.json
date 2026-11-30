@@ -1,0 +1,52 @@
+{
+  "actual_report_25pct_example": {
+    "interval_gate_deadband_c": 1.0,
+    "reported_capacity_w": 5125,
+    "true_capacity_w": 4100
+  },
+  "at_4100_w_fixed_deadband": {
+    "cases": 6,
+    "cost_max": 38.16428699336179,
+    "cost_min": 18.63862309176119,
+    "failures": 6
+  },
+  "budget_failures": {
+    "accurate": {
+      "anchor_d0": 0,
+      "fixed_d1": 21,
+      "interval25_gate": 0,
+      "original_v1g_gate": 9
+    },
+    "overreported_25pct": {
+      "anchor_d0": 0,
+      "fixed_d1": 21,
+      "interval25_gate": 9,
+      "original_v1g_gate": 21
+    },
+    "overreported_35pct": {
+      "anchor_d0": 0,
+      "fixed_d1": 21,
+      "interval25_gate": 21,
+      "original_v1g_gate": 21
+    },
+    "stale_8000w": {
+      "anchor_d0": 0,
+      "fixed_d1": 21,
+      "interval25_gate": 21,
+      "original_v1g_gate": 21
+    }
+  },
+  "energy_proxy_totals_accurate": {
+    "anchor_d0": 6423.462165665627,
+    "fixed_d1": 5945.8793594121935,
+    "interval25_gate": 6285.288878766695,
+    "original_v1g_gate": 6080.829566955566
+  },
+  "failures": [],
+  "note": "No simulator, model training, final-test access or frozen file modification.",
+  "physical_rollouts": 84,
+  "provenance": "frozen Stage 5 DEVELOPMENT archive, not independent confirmation",
+  "routed_records": 672,
+  "status": "PASS_STAGE12_DEVELOPMENT_CLAIM_RECHECK",
+  "unique_physical_scenarios": 42
+}

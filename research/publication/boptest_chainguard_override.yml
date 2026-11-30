@@ -1,0 +1,10 @@
+services:
+  minio:
+    image: cgr.dev/chainguard/minio:latest
+    tmpfs:
+      - /data:uid=65532,gid=65532,mode=0700
+
+  mc:
+    image: cgr.dev/chainguard/minio-client:latest
+    environment:
+      MC_CONFIG_DIR: /tmp/.mc
